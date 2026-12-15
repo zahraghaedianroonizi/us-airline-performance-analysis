@@ -176,7 +176,7 @@ The dashboard work covers:
 
 Explore the full interactive dashboard on Tableau Public, including airline performance, flight delays, airport comparisons, and SARIMA forecasting.
 
-👉 [View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/zahra.ghaedian/viz/US_Airline_OnTime_Performance_Final_Dashboard)
+👉 [View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/zahra.ghaedian/viz/US_Airline_OnTime_Performance_Final_Dashboard/AirlineOn-TimePerformanceDashboard)
 
 
 ## 🛠️ Technical Skills & Methods
